@@ -71,6 +71,15 @@ A flat list view of all resources. Category: **Tooling** | Sorted: by date creat
 <td colspan="4"><img src="https://img.shields.io/github/stars/foxj77/claudectx?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/foxj77/claudectx?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/foxj77/claudectx?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/foxj77/claudectx?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/foxj77/claudectx?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/foxj77/claudectx?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/foxj77/claudectx?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/foxj77/claudectx?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/foxj77/claudectx?style=flat-square" alt="license"></td>
 </tr>
 <tr>
+<td><a href="https://github.com/nowork-studio/toprank"><b>Toprank</b></a><br>by <a href="https://github.com/nowork-studio">nowork-studio</a></td>
+<td>Tooling</td>
+<td>General</td>
+<td>Open-source MIT Claude Code plugin with 9 SEO and Google Ads skills. Connects Google Search Console, PageSpeed Insights, and the Google Ads API to ship fixes such as meta tag rewrites, JSON-LD schema generation, keyword bid adjustments, and CMS content pushes.</td>
+</tr>
+<tr>
+<td colspan="4"><img src="https://img.shields.io/github/stars/nowork-studio/toprank?style=flat-square" alt="stars"> <img src="https://img.shields.io/github/forks/nowork-studio/toprank?style=flat-square" alt="forks"> <img src="https://img.shields.io/github/issues/nowork-studio/toprank?style=flat-square" alt="issues"> <img src="https://img.shields.io/github/issues-pr/nowork-studio/toprank?style=flat-square" alt="prs"> <img src="https://img.shields.io/github/created-at/nowork-studio/toprank?style=flat-square" alt="created"> <img src="https://img.shields.io/github/last-commit/nowork-studio/toprank?style=flat-square" alt="last-commit"> <img src="https://img.shields.io/github/release-date/nowork-studio/toprank?style=flat-square" alt="release-date"> <img src="https://img.shields.io/github/v/release/nowork-studio/toprank?style=flat-square" alt="version"> <img src="https://img.shields.io/github/license/nowork-studio/toprank?style=flat-square" alt="license"></td>
+</tr>
+<tr>
 <td><a href="https://github.com/nulone/claude-rules-doctor"><b>claude-rules-doctor</b></a><br>by <a href="https://github.com/nulone">nulone</a></td>
 <td>Tooling</td>
 <td>Config Managers</td>
@@ -471,6 +480,6 @@ A flat list view of all resources. Category: **Tooling** | Sorted: by date creat
 
 ---
 
-**Total Resources:** 46
+**Total Resources:** 47
 
-**Last Generated:** 2026-03-02
+**Last Generated:** 2026-04-11
